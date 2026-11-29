@@ -6,7 +6,7 @@
   "generation_method": "direct",
   "title": "Peter's New School",
   "run_id": "nlp-c11_20261130_002924",
-  "script_path": "script/task/p003_direct_v2.2.json",
+  "script_path": "script/p003_direct_v2.2.json",
   "model_path": "Qwen3-TTS-12Hz-0.6B-CustomVoice",
   "model": "Qwen3-TTS-12Hz-0.6B-CustomVoice",
   "torch_version": "2.6.0+cu126",
