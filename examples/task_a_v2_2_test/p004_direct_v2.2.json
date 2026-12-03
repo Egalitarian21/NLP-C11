@@ -1,0 +1,137 @@
+{
+  "schema_version": "1.0",
+  "passage_id": "p004",
+  "generation_method": "direct",
+  "title": "Our Favourite Subjects",
+  "language": "en",
+  "target_words": [
+    "future",
+    "singer",
+    "scientist",
+    "instrument",
+    "useful"
+  ],
+  "characters": [
+    {
+      "id": "c1",
+      "name": "Li Wei"
+    },
+    {
+      "id": "c2",
+      "name": "Emma"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "scene_1",
+      "location": "School library",
+      "dialogue": [
+        {
+          "line_id": "line_1",
+          "speaker_id": "c1",
+          "text": "Hi Emma! I'm from China. This term I have Chinese, history, maths, English, PE, and IT.",
+          "emotion": "happy",
+          "action": "wave",
+          "source_sentence_ids": [
+            "s012",
+            "s013"
+          ]
+        },
+        {
+          "line_id": "line_2",
+          "speaker_id": "c2",
+          "text": "I'm a student in Canada. I'm very busy this year. I study maths, music, French, history, English, IT, science, and gym.",
+          "emotion": "neutral",
+          "action": "nod",
+          "source_sentence_ids": [
+            "s001",
+            "s002",
+            "s003"
+          ]
+        },
+        {
+          "line_id": "line_3",
+          "speaker_id": "c1",
+          "text": "What's your favourite class and why?",
+          "emotion": "curious",
+          "action": "look_at",
+          "source_sentence_ids": [
+            "s011"
+          ]
+        },
+        {
+          "line_id": "line_4",
+          "speaker_id": "c2",
+          "text": "My favourite subject is music because the class is fun and we learn a lot of new songs. Music always makes me happy.",
+          "emotion": "happy",
+          "action": "none",
+          "source_sentence_ids": [
+            "s004",
+            "s005"
+          ]
+        },
+        {
+          "line_id": "line_5",
+          "speaker_id": "c2",
+          "text": "My music teacher is excellent. He lets us play all kinds of interesting instruments.",
+          "emotion": "excited",
+          "action": "point",
+          "source_sentence_ids": [
+            "s006",
+            "s007"
+          ]
+        },
+        {
+          "line_id": "line_6",
+          "speaker_id": "c2",
+          "text": "I want to be a singer in the future.",
+          "emotion": "excited",
+          "action": "none",
+          "source_sentence_ids": [
+            "s008"
+          ]
+        },
+        {
+          "line_id": "line_7",
+          "speaker_id": "c1",
+          "text": "That's great! I like all the subjects, but my favourite is maths.",
+          "emotion": "happy",
+          "action": "nod",
+          "source_sentence_ids": [
+            "s014"
+          ]
+        },
+        {
+          "line_id": "line_8",
+          "speaker_id": "c1",
+          "text": "I like it because I'm good with numbers. We learn how to work out maths problems in class.",
+          "emotion": "neutral",
+          "action": "none",
+          "source_sentence_ids": [
+            "s015",
+            "s016"
+          ]
+        },
+        {
+          "line_id": "line_9",
+          "speaker_id": "c1",
+          "text": "It feels like magic and is really fun. Maths is very useful in our life, and I want to be a scientist in the future.",
+          "emotion": "excited",
+          "action": "none",
+          "source_sentence_ids": [
+            "s017",
+            "s018"
+          ]
+        },
+        {
+          "line_id": "line_10",
+          "speaker_id": "c2",
+          "text": "So you like maths because it's useful, and I like music because it's fun. We both have big dreams!",
+          "emotion": "happy",
+          "action": "nod",
+          "source_sentence_ids": []
+        }
+      ]
+    }
+  ]
+}

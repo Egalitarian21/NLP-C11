@@ -1,0 +1,183 @@
+{
+  "schema_version": "1.0",
+  "passage_id": "p002",
+  "generation_method": "direct",
+  "title": "Lily's Family Photo",
+  "language": "en",
+  "target_words": [
+    "hat",
+    "chess",
+    "handsome",
+    "knee",
+    "really"
+  ],
+  "characters": [
+    {
+      "id": "c1",
+      "name": "Lily"
+    },
+    {
+      "id": "c2",
+      "name": "Sam"
+    },
+    {
+      "id": "c3",
+      "name": "Mum"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "scene_1",
+      "location": "Living room",
+      "dialogue": [
+        {
+          "line_id": "line_1",
+          "speaker_id": "c1",
+          "text": "Look, Sam! Here's a photo of our big family.",
+          "emotion": "happy",
+          "action": "point",
+          "source_sentence_ids": [
+            "s002",
+            "s003"
+          ]
+        },
+        {
+          "line_id": "line_2",
+          "speaker_id": "c2",
+          "text": "I see you! You're the one with the pink hat.",
+          "emotion": "excited",
+          "action": "point",
+          "source_sentence_ids": [
+            "s004"
+          ]
+        },
+        {
+          "line_id": "line_3",
+          "speaker_id": "c1",
+          "text": "Yes! And this is Dad on the left. He's very handsome.",
+          "emotion": "happy",
+          "action": "point",
+          "source_sentence_ids": [
+            "s005",
+            "s006"
+          ]
+        },
+        {
+          "line_id": "line_4",
+          "speaker_id": "c2",
+          "text": "I'm on his knee! I'm seven, and I really like chess.",
+          "emotion": "happy",
+          "action": "nod",
+          "source_sentence_ids": [
+            "s008",
+            "s009"
+          ]
+        },
+        {
+          "line_id": "line_5",
+          "speaker_id": "c1",
+          "text": "That's right. And Mum is on the right. She's beautiful and kind.",
+          "emotion": "happy",
+          "action": "point",
+          "source_sentence_ids": [
+            "s010",
+            "s011"
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_2",
+      "location": "Living room",
+      "dialogue": [
+        {
+          "line_id": "line_6",
+          "speaker_id": "c3",
+          "text": "Are you two looking at the family photo?",
+          "emotion": "curious",
+          "action": "walk",
+          "source_sentence_ids": [
+            "s003"
+          ]
+        },
+        {
+          "line_id": "line_7",
+          "speaker_id": "c2",
+          "text": "Yes, Mum! Lily showed me the hat and Dad's knee.",
+          "emotion": "excited",
+          "action": "nod",
+          "source_sentence_ids": [
+            "s004",
+            "s008"
+          ]
+        },
+        {
+          "line_id": "line_8",
+          "speaker_id": "c3",
+          "text": "Good. Now, Sam, do you want to play chess with me?",
+          "emotion": "happy",
+          "action": "none",
+          "source_sentence_ids": [
+            "s009"
+          ]
+        },
+        {
+          "line_id": "line_9",
+          "speaker_id": "c2",
+          "text": "Really? Yes! I really like chess!",
+          "emotion": "excited",
+          "action": "nod",
+          "source_sentence_ids": [
+            "s009"
+          ]
+        },
+        {
+          "line_id": "line_10",
+          "speaker_id": "c1",
+          "text": "And I can read a story with you later, Mum.",
+          "emotion": "happy",
+          "action": "none",
+          "source_sentence_ids": [
+            "s012"
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_3",
+      "location": "Living room",
+      "dialogue": [
+        {
+          "line_id": "line_11",
+          "speaker_id": "c3",
+          "text": "That sounds nice. But first, let's play chess.",
+          "emotion": "happy",
+          "action": "none",
+          "source_sentence_ids": [
+            "s009"
+          ]
+        },
+        {
+          "line_id": "line_12",
+          "speaker_id": "c2",
+          "text": "I'm ready! I really want to win.",
+          "emotion": "excited",
+          "action": "nod",
+          "source_sentence_ids": [
+            "s009"
+          ]
+        },
+        {
+          "line_id": "line_13",
+          "speaker_id": "c1",
+          "text": "And after chess, we can look at the photo again. Dad is so handsome!",
+          "emotion": "happy",
+          "action": "point",
+          "source_sentence_ids": [
+            "s006"
+          ]
+        }
+      ]
+    }
+  ]
+}

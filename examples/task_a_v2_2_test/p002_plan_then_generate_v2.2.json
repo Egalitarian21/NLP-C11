@@ -1,0 +1,191 @@
+{
+  "schema_version": "1.0",
+  "passage_id": "p002",
+  "generation_method": "plan_then_generate",
+  "title": "Lily’s Family Photo",
+  "language": "en",
+  "target_words": [
+    "hat",
+    "chess",
+    "handsome",
+    "knee",
+    "really"
+  ],
+  "characters": [
+    {
+      "id": "c1",
+      "name": "Lily"
+    },
+    {
+      "id": "c2",
+      "name": "Tom"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "scene_1",
+      "location": "Lily’s living room",
+      "dialogue": [
+        {
+          "line_id": "line_1",
+          "speaker_id": "c1",
+          "text": "Hi, Tom! I’m Lily from Ireland. I love my big family. Here’s a photo of us.",
+          "emotion": "happy",
+          "action": "point",
+          "source_sentence_ids": [
+            "s001",
+            "s002",
+            "s003"
+          ]
+        },
+        {
+          "line_id": "line_2",
+          "speaker_id": "c2",
+          "text": "Wow, so many people! Who are they?",
+          "emotion": "curious",
+          "action": "look_at",
+          "source_sentence_ids": []
+        },
+        {
+          "line_id": "line_3",
+          "speaker_id": "c1",
+          "text": "I’m the one with the pink hat.",
+          "emotion": "happy",
+          "action": "point",
+          "source_sentence_ids": [
+            "s004"
+          ]
+        },
+        {
+          "line_id": "line_4",
+          "speaker_id": "c2",
+          "text": "Oh, I see you! And who is this man on the left?",
+          "emotion": "curious",
+          "action": "point",
+          "source_sentence_ids": []
+        },
+        {
+          "line_id": "line_5",
+          "speaker_id": "c1",
+          "text": "This is my dad, Fred. He’s very handsome. He often plays tennis with me.",
+          "emotion": "happy",
+          "action": "point",
+          "source_sentence_ids": [
+            "s005",
+            "s006",
+            "s007"
+          ]
+        },
+        {
+          "line_id": "line_6",
+          "speaker_id": "c2",
+          "text": "And the little boy on his knee?",
+          "emotion": "curious",
+          "action": "point",
+          "source_sentence_ids": [
+            "s008"
+          ]
+        },
+        {
+          "line_id": "line_7",
+          "speaker_id": "c1",
+          "text": "That’s my little brother, Sam. He’s seven, and he really likes chess.",
+          "emotion": "happy",
+          "action": "nod",
+          "source_sentence_ids": [
+            "s008",
+            "s009"
+          ]
+        },
+        {
+          "line_id": "line_8",
+          "speaker_id": "c2",
+          "text": "Chess? That’s a great game!",
+          "emotion": "surprised",
+          "action": "none",
+          "source_sentence_ids": []
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_2",
+      "location": "Lily’s living room",
+      "dialogue": [
+        {
+          "line_id": "line_9",
+          "speaker_id": "c2",
+          "text": "Who is the woman on the right?",
+          "emotion": "curious",
+          "action": "point",
+          "source_sentence_ids": [
+            "s010"
+          ]
+        },
+        {
+          "line_id": "line_10",
+          "speaker_id": "c1",
+          "text": "That’s my mum, Jane. She’s beautiful and kind. She always reads me a story at night.",
+          "emotion": "happy",
+          "action": "point",
+          "source_sentence_ids": [
+            "s010",
+            "s011",
+            "s012"
+          ]
+        },
+        {
+          "line_id": "line_11",
+          "speaker_id": "c2",
+          "text": "And the two people in the middle?",
+          "emotion": "curious",
+          "action": "point",
+          "source_sentence_ids": [
+            "s013"
+          ]
+        },
+        {
+          "line_id": "line_12",
+          "speaker_id": "c1",
+          "text": "My grandparents, Jack and Sarah. They’re my dad’s parents. They have a dog, Oscar.",
+          "emotion": "happy",
+          "action": "point",
+          "source_sentence_ids": [
+            "s013",
+            "s014",
+            "s015",
+            "s016"
+          ]
+        },
+        {
+          "line_id": "line_13",
+          "speaker_id": "c2",
+          "text": "Do they have other grandchildren?",
+          "emotion": "curious",
+          "action": "none",
+          "source_sentence_ids": [
+            "s017"
+          ]
+        },
+        {
+          "line_id": "line_14",
+          "speaker_id": "c1",
+          "text": "Yes, three: Sam, my cousin Lucy, and me. They often say I’m their favourite grandchild, but I think they say the same to all of us!",
+          "emotion": "happy",
+          "action": "nod",
+          "source_sentence_ids": [
+            "s017",
+            "s018"
+          ]
+        },
+        {
+          "line_id": "line_15",
+          "speaker_id": "c2",
+          "text": "That’s funny! Your family photo is really nice.",
+          "emotion": "happy",
+          "action": "none",
+          "source_sentence_ids": []
+        }
+      ]
+    }
+  ]
+}

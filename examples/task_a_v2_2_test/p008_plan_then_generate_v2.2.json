@@ -1,0 +1,149 @@
+{
+  "schema_version": "1.0",
+  "passage_id": "p008",
+  "generation_method": "plan_then_generate",
+  "title": "Every Elephant Counts",
+  "language": "en",
+  "target_words": [
+    "save",
+    "forest",
+    "kill",
+    "danger",
+    "playful"
+  ],
+  "characters": [
+    {
+      "id": "c1",
+      "name": "Malee"
+    },
+    {
+      "id": "c2",
+      "name": "Ben"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "scene_1",
+      "location": "At school, after class",
+      "dialogue": [
+        {
+          "line_id": "line_1",
+          "speaker_id": "c1",
+          "text": "Ben, the elephant is my favourite animal. They are strong and clever.",
+          "emotion": "happy",
+          "action": "look_at",
+          "source_sentence_ids": [
+            "s002",
+            "s003"
+          ]
+        },
+        {
+          "line_id": "line_2",
+          "speaker_id": "c2",
+          "text": "Really? What do they like to do?",
+          "emotion": "curious",
+          "action": "none",
+          "source_sentence_ids": []
+        },
+        {
+          "line_id": "line_3",
+          "speaker_id": "c1",
+          "text": "They are very playful. They love to play in the water, and they are great swimmers.",
+          "emotion": "excited",
+          "action": "wave",
+          "source_sentence_ids": [
+            "s012",
+            "s013"
+          ]
+        },
+        {
+          "line_id": "line_4",
+          "speaker_id": "c2",
+          "text": "That sounds fun! But are they safe?",
+          "emotion": "curious",
+          "action": "none",
+          "source_sentence_ids": []
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_2",
+      "location": "In the classroom, looking at a poster",
+      "dialogue": [
+        {
+          "line_id": "line_5",
+          "speaker_id": "c1",
+          "text": "No, they are in danger. They live in the forest, but people cut down too many trees.",
+          "emotion": "sad",
+          "action": "point",
+          "source_sentence_ids": [
+            "s020",
+            "s021"
+          ]
+        },
+        {
+          "line_id": "line_6",
+          "speaker_id": "c2",
+          "text": "That is terrible. Why do people cut down the forest?",
+          "emotion": "surprised",
+          "action": "none",
+          "source_sentence_ids": []
+        },
+        {
+          "line_id": "line_7",
+          "speaker_id": "c1",
+          "text": "They want the wood. And some people kill elephants for their ivory.",
+          "emotion": "sad",
+          "action": "none",
+          "source_sentence_ids": [
+            "s022"
+          ]
+        },
+        {
+          "line_id": "line_8",
+          "speaker_id": "c2",
+          "text": "That is awful. What can we do to help?",
+          "emotion": "sad",
+          "action": "none",
+          "source_sentence_ids": []
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_3",
+      "location": "At the school gate, after school",
+      "dialogue": [
+        {
+          "line_id": "line_9",
+          "speaker_id": "c1",
+          "text": "We can save the forest. We can also tell people not to buy things made of ivory.",
+          "emotion": "excited",
+          "action": "nod",
+          "source_sentence_ids": [
+            "s023"
+          ]
+        },
+        {
+          "line_id": "line_10",
+          "speaker_id": "c2",
+          "text": "I will not buy ivory things. And I will help save the forest too.",
+          "emotion": "happy",
+          "action": "nod",
+          "source_sentence_ids": [
+            "s023"
+          ]
+        },
+        {
+          "line_id": "line_11",
+          "speaker_id": "c1",
+          "text": "Great! Every elephant counts.",
+          "emotion": "happy",
+          "action": "wave",
+          "source_sentence_ids": [
+            "s024"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "schema_version": "1.0",
+  "passage_id": "p007",
+  "generation_method": "plan_then_generate",
+  "title": "A Tree for My Birthday",
+  "language": "en",
+  "target_words": [
+    "celebrate",
+    "mark",
+    "blow",
+    "height",
+    "grow"
+  ],
+  "characters": [
+    {
+      "id": "c1",
+      "name": "Lily"
+    },
+    {
+      "id": "c2",
+      "name": "Tom"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "scene_1",
+      "location": "Under the big tree in the village",
+      "dialogue": [
+        {
+          "line_id": "line_1",
+          "speaker_id": "c1",
+          "text": "My birthday is on 13th June. I always eat birthday noodles with eggs.",
+          "emotion": "happy",
+          "action": "none",
+          "source_sentence_ids": [
+            "s001",
+            "s002"
+          ]
+        },
+        {
+          "line_id": "line_2",
+          "speaker_id": "c1",
+          "text": "Long noodles mean a long life. Every year we take a photo under this big tree.",
+          "emotion": "happy",
+          "action": "point",
+          "source_sentence_ids": [
+            "s003",
+            "s004"
+          ]
+        },
+        {
+          "line_id": "line_3",
+          "speaker_id": "c1",
+          "text": "This year I want to plant a small tree for my 14th birthday and watch it grow with me.",
+          "emotion": "excited",
+          "action": "none",
+          "source_sentence_ids": [
+            "s006",
+            "s007"
+          ]
+        },
+        {
+          "line_id": "line_4",
+          "speaker_id": "c1",
+          "text": "How do you celebrate your birthday?",
+          "emotion": "curious",
+          "action": "look_at",
+          "source_sentence_ids": [
+            "s009"
+          ]
+        },
+        {
+          "line_id": "line_5",
+          "speaker_id": "c2",
+          "text": "Planting a tree is a great idea! My birthday is on 28th July.",
+          "emotion": "excited",
+          "action": "nod",
+          "source_sentence_ids": [
+            "s010",
+            "s011"
+          ]
+        },
+        {
+          "line_id": "line_6",
+          "speaker_id": "c2",
+          "text": "I usually have a party with friends. My mother makes my favourite chocolate cake.",
+          "emotion": "happy",
+          "action": "none",
+          "source_sentence_ids": [
+            "s012",
+            "s013"
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_2",
+      "location": "At Tom's house, near the door",
+      "dialogue": [
+        {
+          "line_id": "line_7",
+          "speaker_id": "c2",
+          "text": "Everyone sings the Happy Birthday song. Then I make a wish and blow out the candles.",
+          "emotion": "happy",
+          "action": "none",
+          "source_sentence_ids": [
+            "s014"
+          ]
+        },
+        {
+          "line_id": "line_8",
+          "speaker_id": "c2",
+          "text": "Next we enjoy the cake, and I open all my gifts.",
+          "emotion": "happy",
+          "action": "none",
+          "source_sentence_ids": [
+            "s015"
+          ]
+        },
+        {
+          "line_id": "line_9",
+          "speaker_id": "c1",
+          "text": "What are these lines on the door?",
+          "emotion": "curious",
+          "action": "point",
+          "source_sentence_ids": []
+        },
+        {
+          "line_id": "line_10",
+          "speaker_id": "c2",
+          "text": "My father marks my height on the door every year. It's fun to look at the marks later.",
+          "emotion": "happy",
+          "action": "point",
+          "source_sentence_ids": [
+            "s016",
+            "s017"
+          ]
+        },
+        {
+          "line_id": "line_11",
+          "speaker_id": "c2",
+          "text": "Next time I also want to do something different. Any good ideas?",
+          "emotion": "curious",
+          "action": "none",
+          "source_sentence_ids": [
+            "s018",
+            "s019"
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_3",
+      "location": "Back under the big tree",
+      "dialogue": [
+        {
+          "line_id": "line_12",
+          "speaker_id": "c1",
+          "text": "Your height marks show how you grow. You could plant a tree and watch it grow too!",
+          "emotion": "excited",
+          "action": "nod",
+          "source_sentence_ids": [
+            "s007",
+            "s016"
+          ]
+        },
+        {
+          "line_id": "line_13",
+          "speaker_id": "c2",
+          "text": "That's a great idea! I'll plant a tree for my next birthday and celebrate with my family.",
+          "emotion": "happy",
+          "action": "nod",
+          "source_sentence_ids": [
+            "s010",
+            "s012"
+          ]
+        }
+      ]
+    }
+  ]
+}

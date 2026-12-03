@@ -1,0 +1,167 @@
+{
+  "schema_version": "1.0",
+  "passage_id": "p013",
+  "generation_method": "plan_then_generate",
+  "title": "Peter’s Mount Huangshan Trip",
+  "language": "en",
+  "target_words": [
+    "wet",
+    "fog",
+    "tourist",
+    "tiring",
+    "ground"
+  ],
+  "characters": [
+    {
+      "id": "c1",
+      "name": "Peter"
+    },
+    {
+      "id": "c2",
+      "name": "Helen"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "scene_1",
+      "location": "On the mountain path",
+      "dialogue": [
+        {
+          "line_id": "line_1",
+          "speaker_id": "c1",
+          "text": "I’m visiting Mount Huangshan with my family today, but I’m not really enjoying it.",
+          "emotion": "sad",
+          "action": "none",
+          "source_sentence_ids": [
+            "s001",
+            "s002"
+          ]
+        },
+        {
+          "line_id": "line_2",
+          "speaker_id": "c2",
+          "text": "Why not? Look, everything is grey because of the heavy fog.",
+          "emotion": "curious",
+          "action": "point",
+          "source_sentence_ids": [
+            "s003"
+          ]
+        },
+        {
+          "line_id": "line_3",
+          "speaker_id": "c1",
+          "text": "Yes, and the ground is very wet, so we have to climb slowly.",
+          "emotion": "sad",
+          "action": "look_at",
+          "source_sentence_ids": [
+            "s004"
+          ]
+        },
+        {
+          "line_id": "line_4",
+          "speaker_id": "c2",
+          "text": "Climbing is tiring, but we can take a rest soon.",
+          "emotion": "neutral",
+          "action": "walk",
+          "source_sentence_ids": [
+            "s005"
+          ]
+        },
+        {
+          "line_id": "line_5",
+          "speaker_id": "c1",
+          "text": "My shoes are all wet and dirty too. I need a break.",
+          "emotion": "sad",
+          "action": "none",
+          "source_sentence_ids": [
+            "s006"
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_2",
+      "location": "At the rest area",
+      "dialogue": [
+        {
+          "line_id": "line_6",
+          "speaker_id": "c1",
+          "text": "There are many other tourists at this rest area, but they don’t seem tired at all.",
+          "emotion": "surprised",
+          "action": "look_at",
+          "source_sentence_ids": [
+            "s007"
+          ]
+        },
+        {
+          "line_id": "line_7",
+          "speaker_id": "c2",
+          "text": "Instead, they’re talking and laughing! You should rest and then we can go on.",
+          "emotion": "happy",
+          "action": "wave",
+          "source_sentence_ids": [
+            "s008"
+          ]
+        },
+        {
+          "line_id": "line_8",
+          "speaker_id": "c1",
+          "text": "You’re in high spirits too, Helen. How do you do it?",
+          "emotion": "curious",
+          "action": "look_at",
+          "source_sentence_ids": [
+            "s009"
+          ]
+        },
+        {
+          "line_id": "line_9",
+          "speaker_id": "c2",
+          "text": "We’re here at Bright Peak. Mount Huangshan is beautiful in the sunlight, so let’s keep going!",
+          "emotion": "excited",
+          "action": "point",
+          "source_sentence_ids": [
+            "s010",
+            "s011"
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_3",
+      "location": "At the top of the mountain",
+      "dialogue": [
+        {
+          "line_id": "line_10",
+          "speaker_id": "c1",
+          "text": "I’m tired and hungry, but it feels good to be at the top!",
+          "emotion": "happy",
+          "action": "none",
+          "source_sentence_ids": [
+            "s012"
+          ]
+        },
+        {
+          "line_id": "line_11",
+          "speaker_id": "c2",
+          "text": "See? The tiring climb was worth it. The fog is gone and the view is wonderful.",
+          "emotion": "happy",
+          "action": "point",
+          "source_sentence_ids": [
+            "s011"
+          ]
+        },
+        {
+          "line_id": "line_12",
+          "speaker_id": "c1",
+          "text": "Yes, even with the wet ground and my dirty shoes, I’m glad we came.",
+          "emotion": "happy",
+          "action": "nod",
+          "source_sentence_ids": [
+            "s004",
+            "s006"
+          ]
+        }
+      ]
+    }
+  ]
+}

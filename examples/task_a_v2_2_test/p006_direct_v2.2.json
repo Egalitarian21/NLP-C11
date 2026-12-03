@@ -1,0 +1,220 @@
+{
+  "schema_version": "1.0",
+  "passage_id": "p006",
+  "generation_method": "direct",
+  "title": "Timo's Busy Tuesday",
+  "language": "en",
+  "target_words": [
+    "prepare",
+    "usually",
+    "finish",
+    "break",
+    "everyday"
+  ],
+  "characters": [
+    {
+      "id": "c1",
+      "name": "Timo"
+    },
+    {
+      "id": "c2",
+      "name": "Mia"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "scene_1",
+      "location": "Timo's home, morning",
+      "dialogue": [
+        {
+          "line_id": "line_1",
+          "speaker_id": "c1",
+          "text": "Hi Mia! I usually get up at 7:40 on Tuesdays.",
+          "emotion": "neutral",
+          "action": "none",
+          "source_sentence_ids": [
+            "s005"
+          ]
+        },
+        {
+          "line_id": "line_2",
+          "speaker_id": "c2",
+          "text": "That's early! Do you listen to music?",
+          "emotion": "curious",
+          "action": "look_at",
+          "source_sentence_ids": [
+            "s006"
+          ]
+        },
+        {
+          "line_id": "line_3",
+          "speaker_id": "c1",
+          "text": "Yes, I often listen to the news or music. Then I walk to school.",
+          "emotion": "happy",
+          "action": "nod",
+          "source_sentence_ids": [
+            "s006",
+            "s007"
+          ]
+        },
+        {
+          "line_id": "line_4",
+          "speaker_id": "c2",
+          "text": "Is your school far?",
+          "emotion": "curious",
+          "action": "none",
+          "source_sentence_ids": [
+            "s008"
+          ]
+        },
+        {
+          "line_id": "line_5",
+          "speaker_id": "c1",
+          "text": "No, it's only a 10-minute walk. School begins at 9:00.",
+          "emotion": "neutral",
+          "action": "walk",
+          "source_sentence_ids": [
+            "s008",
+            "s009"
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_2",
+      "location": "School, midday",
+      "dialogue": [
+        {
+          "line_id": "line_6",
+          "speaker_id": "c2",
+          "text": "How many students are in your class?",
+          "emotion": "curious",
+          "action": "look_at",
+          "source_sentence_ids": [
+            "s010"
+          ]
+        },
+        {
+          "line_id": "line_7",
+          "speaker_id": "c1",
+          "text": "There are 18 students. Each lesson is 45 minutes, and there's a break between lessons.",
+          "emotion": "neutral",
+          "action": "none",
+          "source_sentence_ids": [
+            "s010",
+            "s011"
+          ]
+        },
+        {
+          "line_id": "line_8",
+          "speaker_id": "c2",
+          "text": "What lessons do you have in the morning?",
+          "emotion": "curious",
+          "action": "none",
+          "source_sentence_ids": [
+            "s012"
+          ]
+        },
+        {
+          "line_id": "line_9",
+          "speaker_id": "c1",
+          "text": "I have one Finnish lesson and two home economics lessons.",
+          "emotion": "neutral",
+          "action": "nod",
+          "source_sentence_ids": [
+            "s012"
+          ]
+        },
+        {
+          "line_id": "line_10",
+          "speaker_id": "c2",
+          "text": "When do you have lunch?",
+          "emotion": "curious",
+          "action": "none",
+          "source_sentence_ids": [
+            "s013"
+          ]
+        },
+        {
+          "line_id": "line_11",
+          "speaker_id": "c1",
+          "text": "At 12:00. Afternoon lessons begin at 12:30 and finish at 2:15.",
+          "emotion": "neutral",
+          "action": "point",
+          "source_sentence_ids": [
+            "s013",
+            "s014"
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_3",
+      "location": "Timo's home, evening",
+      "dialogue": [
+        {
+          "line_id": "line_12",
+          "speaker_id": "c2",
+          "text": "What do you do after school?",
+          "emotion": "curious",
+          "action": "none",
+          "source_sentence_ids": [
+            "s015"
+          ]
+        },
+        {
+          "line_id": "line_13",
+          "speaker_id": "c1",
+          "text": "I go to my ice hockey club. I usually get home around 4:00.",
+          "emotion": "happy",
+          "action": "walk",
+          "source_sentence_ids": [
+            "s015",
+            "s016"
+          ]
+        },
+        {
+          "line_id": "line_14",
+          "speaker_id": "c2",
+          "text": "It's dark outside! What do you do then?",
+          "emotion": "surprised",
+          "action": "point",
+          "source_sentence_ids": [
+            "s017"
+          ]
+        },
+        {
+          "line_id": "line_15",
+          "speaker_id": "c1",
+          "text": "I often have dinner at 6:00. After that, I read with my parents for an hour. That's an important part of my everyday life.",
+          "emotion": "happy",
+          "action": "nod",
+          "source_sentence_ids": [
+            "s018",
+            "s019",
+            "s020"
+          ]
+        },
+        {
+          "line_id": "line_16",
+          "speaker_id": "c2",
+          "text": "And then?",
+          "emotion": "curious",
+          "action": "none",
+          "source_sentence_ids": []
+        },
+        {
+          "line_id": "line_17",
+          "speaker_id": "c1",
+          "text": "Then I prepare my schoolbag for the next day. At 9:30, it's time for bed.",
+          "emotion": "neutral",
+          "action": "none",
+          "source_sentence_ids": [
+            "s021",
+            "s022"
+          ]
+        }
+      ]
+    }
+  ]
+}

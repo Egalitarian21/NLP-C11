@@ -1,0 +1,190 @@
+{
+  "schema_version": "1.0",
+  "passage_id": "p010",
+  "generation_method": "direct",
+  "title": "Three Friends, Three Ways to Keep Fit",
+  "language": "en",
+  "target_words": [
+    "fit",
+    "team",
+    "baseball",
+    "app",
+    "encourage"
+  ],
+  "characters": [
+    {
+      "id": "c1",
+      "name": "Leo"
+    },
+    {
+      "id": "c2",
+      "name": "Mia"
+    },
+    {
+      "id": "c3",
+      "name": "Sam"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "scene_1",
+      "location": "School playground",
+      "dialogue": [
+        {
+          "line_id": "line_1",
+          "speaker_id": "c1",
+          "text": "I want to be really fit this year. I jog and swim, but I need a plan.",
+          "emotion": "excited",
+          "action": "none",
+          "source_sentence_ids": [
+            "s007",
+            "s008"
+          ]
+        },
+        {
+          "line_id": "line_2",
+          "speaker_id": "c2",
+          "text": "Try this exercise app! It gives me exercises every day and shows my progress.",
+          "emotion": "happy",
+          "action": "point",
+          "source_sentence_ids": [
+            "s009",
+            "s010",
+            "s011"
+          ]
+        },
+        {
+          "line_id": "line_3",
+          "speaker_id": "c1",
+          "text": "That sounds great. My friends use it too, so we can have fun together.",
+          "emotion": "happy",
+          "action": "nod",
+          "source_sentence_ids": [
+            "s012",
+            "s013"
+          ]
+        },
+        {
+          "line_id": "line_4",
+          "speaker_id": "c3",
+          "text": "I play baseball in the school club. It keeps me fit and builds team spirit.",
+          "emotion": "excited",
+          "action": "none",
+          "source_sentence_ids": [
+            "s014",
+            "s019",
+            "s020"
+          ]
+        },
+        {
+          "line_id": "line_5",
+          "speaker_id": "c2",
+          "text": "We encourage one another to do tricks on our skateboards. It's hard but fun!",
+          "emotion": "happy",
+          "action": "wave",
+          "source_sentence_ids": [
+            "s004",
+            "s005"
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_2",
+      "location": "Baseball field",
+      "dialogue": [
+        {
+          "line_id": "line_6",
+          "speaker_id": "c3",
+          "text": "We practise three times a week. The other teams are great, but ours is the best!",
+          "emotion": "excited",
+          "action": "point",
+          "source_sentence_ids": [
+            "s018",
+            "s017"
+          ]
+        },
+        {
+          "line_id": "line_7",
+          "speaker_id": "c1",
+          "text": "I used the app every day this week. I feel stronger already!",
+          "emotion": "happy",
+          "action": "nod",
+          "source_sentence_ids": [
+            "s010",
+            "s011"
+          ]
+        },
+        {
+          "line_id": "line_8",
+          "speaker_id": "c2",
+          "text": "See? The app shows your progress. Keep going!",
+          "emotion": "happy",
+          "action": "look_at",
+          "source_sentence_ids": [
+            "s011"
+          ]
+        },
+        {
+          "line_id": "line_9",
+          "speaker_id": "c3",
+          "text": "We work as a team, and we win or lose as a team. That's team spirit!",
+          "emotion": "neutral",
+          "action": "none",
+          "source_sentence_ids": [
+            "s022",
+            "s020"
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_3",
+      "location": "Skate park",
+      "dialogue": [
+        {
+          "line_id": "line_10",
+          "speaker_id": "c1",
+          "text": "This skate park is cool. Let's practise our tricks together.",
+          "emotion": "excited",
+          "action": "walk",
+          "source_sentence_ids": [
+            "s002",
+            "s003"
+          ]
+        },
+        {
+          "line_id": "line_11",
+          "speaker_id": "c2",
+          "text": "You try first, Leo. We'll encourage you!",
+          "emotion": "happy",
+          "action": "wave",
+          "source_sentence_ids": [
+            "s004"
+          ]
+        },
+        {
+          "line_id": "line_12",
+          "speaker_id": "c1",
+          "text": "I did it! That was difficult, but I feel great!",
+          "emotion": "excited",
+          "action": "none",
+          "source_sentence_ids": [
+            "s005"
+          ]
+        },
+        {
+          "line_id": "line_13",
+          "speaker_id": "c3",
+          "text": "Skateboarding keeps you fit too. And we all have fun together!",
+          "emotion": "happy",
+          "action": "nod",
+          "source_sentence_ids": [
+            "s006",
+            "s013"
+          ]
+        }
+      ]
+    }
+  ]
+}

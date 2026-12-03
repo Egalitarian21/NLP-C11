@@ -1,0 +1,202 @@
+{
+  "schema_version": "1.0",
+  "passage_id": "p014",
+  "generation_method": "direct",
+  "title": "Sam’s School Trip to a Farm",
+  "language": "en",
+  "target_words": [
+    "trip",
+    "plant",
+    "teach",
+    "fill",
+    "explore"
+  ],
+  "characters": [
+    {
+      "id": "c1",
+      "name": "Sam"
+    },
+    {
+      "id": "c2",
+      "name": "Amy"
+    },
+    {
+      "id": "c3",
+      "name": "Farmer"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "scene_1",
+      "location": "Farm entrance and fields",
+      "dialogue": [
+        {
+          "line_id": "line_1",
+          "speaker_id": "c1",
+          "text": "Today we went on a school trip to a farm! I’m so excited.",
+          "emotion": "excited",
+          "action": "walk",
+          "source_sentence_ids": [
+            "s001"
+          ]
+        },
+        {
+          "line_id": "line_2",
+          "speaker_id": "c2",
+          "text": "Me too! Let’s explore the farm first. Look at those large tents!",
+          "emotion": "happy",
+          "action": "point",
+          "source_sentence_ids": [
+            "s003",
+            "s004"
+          ]
+        },
+        {
+          "line_id": "line_3",
+          "speaker_id": "c3",
+          "text": "Welcome! These tents have tomatoes, cucumbers, and many other fruits and vegetables.",
+          "emotion": "neutral",
+          "action": "wave",
+          "source_sentence_ids": [
+            "s004"
+          ]
+        },
+        {
+          "line_id": "line_4",
+          "speaker_id": "c1",
+          "text": "I usually only see them in the supermarket. How do they get to our tables?",
+          "emotion": "curious",
+          "action": "look_at",
+          "source_sentence_ids": [
+            "s005",
+            "s006"
+          ]
+        },
+        {
+          "line_id": "line_5",
+          "speaker_id": "c3",
+          "text": "They go from the fields to your tables. Now, let’s get to work!",
+          "emotion": "neutral",
+          "action": "nod",
+          "source_sentence_ids": [
+            "s005",
+            "s007"
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_2",
+      "location": "Strawberry field and tomato plants",
+      "dialogue": [
+        {
+          "line_id": "line_6",
+          "speaker_id": "c2",
+          "text": "First, we pick strawberries. It seems easy, but it takes time to get it right.",
+          "emotion": "neutral",
+          "action": "none",
+          "source_sentence_ids": [
+            "s008",
+            "s009"
+          ]
+        },
+        {
+          "line_id": "line_7",
+          "speaker_id": "c1",
+          "text": "Slowly, we fill many baskets. My basket is full now!",
+          "emotion": "happy",
+          "action": "none",
+          "source_sentence_ids": [
+            "s010"
+          ]
+        },
+        {
+          "line_id": "line_8",
+          "speaker_id": "c3",
+          "text": "In the afternoon, I’ll teach you how to cut branches and leaves from tomato plants.",
+          "emotion": "neutral",
+          "action": "point",
+          "source_sentence_ids": [
+            "s011"
+          ]
+        },
+        {
+          "line_id": "line_9",
+          "speaker_id": "c2",
+          "text": "Why do we cut them?",
+          "emotion": "curious",
+          "action": "look_at",
+          "source_sentence_ids": []
+        },
+        {
+          "line_id": "line_10",
+          "speaker_id": "c3",
+          "text": "This helps the plant grow more fruit. Now you try.",
+          "emotion": "neutral",
+          "action": "nod",
+          "source_sentence_ids": [
+            "s012"
+          ]
+        },
+        {
+          "line_id": "line_11",
+          "speaker_id": "c1",
+          "text": "Finally, we water the plants. Plants need so much work!",
+          "emotion": "surprised",
+          "action": "none",
+          "source_sentence_ids": [
+            "s013",
+            "s014"
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_3",
+      "location": "Farm exit",
+      "dialogue": [
+        {
+          "line_id": "line_12",
+          "speaker_id": "c2",
+          "text": "It was tiring, but I enjoyed working with my hands.",
+          "emotion": "happy",
+          "action": "none",
+          "source_sentence_ids": [
+            "s015"
+          ]
+        },
+        {
+          "line_id": "line_13",
+          "speaker_id": "c1",
+          "text": "One thing I learnt today: farming isn’t easy!",
+          "emotion": "neutral",
+          "action": "nod",
+          "source_sentence_ids": [
+            "s016"
+          ]
+        },
+        {
+          "line_id": "line_14",
+          "speaker_id": "c3",
+          "text": "You can take some vegetables home. Your mum can cook them for dinner.",
+          "emotion": "happy",
+          "action": "wave",
+          "source_sentence_ids": [
+            "s018"
+          ]
+        },
+        {
+          "line_id": "line_15",
+          "speaker_id": "c1",
+          "text": "They certainly taste better when you work for them! Today was really a day to remember.",
+          "emotion": "happy",
+          "action": "none",
+          "source_sentence_ids": [
+            "s020",
+            "s021"
+          ]
+        }
+      ]
+    }
+  ]
+}

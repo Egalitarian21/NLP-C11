@@ -1,0 +1,179 @@
+{
+  "schema_version": "1.0",
+  "passage_id": "p011",
+  "generation_method": "direct",
+  "title": "A Better Breakfast",
+  "language": "en",
+  "target_words": [
+    "meal",
+    "sugar",
+    "cause",
+    "habit",
+    "instead"
+  ],
+  "characters": [
+    {
+      "id": "c1",
+      "name": "Lily"
+    },
+    {
+      "id": "c2",
+      "name": "Tom"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "scene_1",
+      "location": "School cafeteria",
+      "dialogue": [
+        {
+          "line_id": "line_1",
+          "speaker_id": "c1",
+          "text": "Tom, you look sleepy. Did you have breakfast?",
+          "emotion": "curious",
+          "action": "look_at",
+          "source_sentence_ids": [
+            "s010",
+            "s013"
+          ]
+        },
+        {
+          "line_id": "line_2",
+          "speaker_id": "c2",
+          "text": "No, I was too busy. I often skip breakfast. It's a bad habit.",
+          "emotion": "sad",
+          "action": "none",
+          "source_sentence_ids": [
+            "s011",
+            "s020"
+          ]
+        },
+        {
+          "line_id": "line_3",
+          "speaker_id": "c1",
+          "text": "But food gives us energy. Without it, you feel sleepy and can't focus.",
+          "emotion": "neutral",
+          "action": "nod",
+          "source_sentence_ids": [
+            "s012",
+            "s013"
+          ]
+        },
+        {
+          "line_id": "line_4",
+          "speaker_id": "c2",
+          "text": "I know. I usually grab a sweet snack instead. It's quick.",
+          "emotion": "neutral",
+          "action": "none",
+          "source_sentence_ids": [
+            "s014",
+            "s017"
+          ]
+        },
+        {
+          "line_id": "line_5",
+          "speaker_id": "c1",
+          "text": "Sweet things have lots of sugar. That can cause tooth problems.",
+          "emotion": "curious",
+          "action": "point",
+          "source_sentence_ids": [
+            "s015",
+            "s016"
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_2",
+      "location": "School cafeteria",
+      "dialogue": [
+        {
+          "line_id": "line_6",
+          "speaker_id": "c2",
+          "text": "Really? I didn't know that. So what should I do?",
+          "emotion": "surprised",
+          "action": "none",
+          "source_sentence_ids": []
+        },
+        {
+          "line_id": "line_7",
+          "speaker_id": "c1",
+          "text": "Why not have some fruit instead? An apple is a good snack.",
+          "emotion": "happy",
+          "action": "nod",
+          "source_sentence_ids": [
+            "s017",
+            "s018"
+          ]
+        },
+        {
+          "line_id": "line_8",
+          "speaker_id": "c2",
+          "text": "That's easy. But I also eat fast food every week. It's delicious.",
+          "emotion": "neutral",
+          "action": "none",
+          "source_sentence_ids": [
+            "s003",
+            "s004"
+          ]
+        },
+        {
+          "line_id": "line_9",
+          "speaker_id": "c1",
+          "text": "Fast food has lots of salt, fat, and sugar. Too much can cause heart problems later.",
+          "emotion": "neutral",
+          "action": "look_at",
+          "source_sentence_ids": [
+            "s005",
+            "s007"
+          ]
+        },
+        {
+          "line_id": "line_10",
+          "speaker_id": "c2",
+          "text": "So I should cook my own meals instead?",
+          "emotion": "curious",
+          "action": "none",
+          "source_sentence_ids": [
+            "s008"
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_3",
+      "location": "School cafeteria",
+      "dialogue": [
+        {
+          "line_id": "line_11",
+          "speaker_id": "c1",
+          "text": "Yes! You can make healthy balanced meals. And eat three meals a day.",
+          "emotion": "happy",
+          "action": "nod",
+          "source_sentence_ids": [
+            "s008",
+            "s009"
+          ]
+        },
+        {
+          "line_id": "line_12",
+          "speaker_id": "c2",
+          "text": "I'll try. I'll have breakfast tomorrow and bring an apple for a snack.",
+          "emotion": "excited",
+          "action": "none",
+          "source_sentence_ids": []
+        },
+        {
+          "line_id": "line_13",
+          "speaker_id": "c1",
+          "text": "Great! Remember, healthy eating means good eating habits.",
+          "emotion": "happy",
+          "action": "wave",
+          "source_sentence_ids": [
+            "s020"
+          ]
+        }
+      ]
+    }
+  ]
+}

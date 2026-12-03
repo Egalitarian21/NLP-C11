@@ -1,0 +1,156 @@
+{
+  "schema_version": "1.0",
+  "passage_id": "p015",
+  "generation_method": "direct",
+  "title": "The Ugly Duckling Finds a Friend",
+  "language": "en",
+  "target_words": [
+    "ugly",
+    "search",
+    "decide",
+    "lay",
+    "hen"
+  ],
+  "characters": [
+    {
+      "id": "c1",
+      "name": "Duckling"
+    },
+    {
+      "id": "c2",
+      "name": "Mother Duck"
+    },
+    {
+      "id": "c3",
+      "name": "Hen"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "scene_1",
+      "location": "By the river",
+      "dialogue": [
+        {
+          "line_id": "line_1",
+          "speaker_id": "c2",
+          "text": "Look at your brothers and sisters. They are small and yellow. But you are big and grey.",
+          "emotion": "neutral",
+          "action": "look_at",
+          "source_sentence_ids": [
+            "s003"
+          ]
+        },
+        {
+          "line_id": "line_2",
+          "speaker_id": "c1",
+          "text": "The other ducklings say I am ugly. They tell me to go away.",
+          "emotion": "sad",
+          "action": "none",
+          "source_sentence_ids": [
+            "s005",
+            "s009"
+          ]
+        },
+        {
+          "line_id": "line_3",
+          "speaker_id": "c2",
+          "text": "That is not nice. You are still a duck like us. You swim well.",
+          "emotion": "neutral",
+          "action": "nod",
+          "source_sentence_ids": [
+            "s006",
+            "s007",
+            "s008"
+          ]
+        },
+        {
+          "line_id": "line_4",
+          "speaker_id": "c1",
+          "text": "I am very sad. I decide to search for a new home.",
+          "emotion": "sad",
+          "action": "walk",
+          "source_sentence_ids": [
+            "s010"
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_2",
+      "location": "Near a farm",
+      "dialogue": [
+        {
+          "line_id": "line_5",
+          "speaker_id": "c1",
+          "text": "May I stay with you? I have no home.",
+          "emotion": "curious",
+          "action": "look_at",
+          "source_sentence_ids": [
+            "s014"
+          ]
+        },
+        {
+          "line_id": "line_6",
+          "speaker_id": "c3",
+          "text": "No, you cannot stay. You cannot purr, and you cannot lay eggs.",
+          "emotion": "neutral",
+          "action": "none",
+          "source_sentence_ids": [
+            "s015",
+            "s016"
+          ]
+        },
+        {
+          "line_id": "line_7",
+          "speaker_id": "c1",
+          "text": "I cannot lay eggs like a hen. I will keep searching.",
+          "emotion": "sad",
+          "action": "walk",
+          "source_sentence_ids": [
+            "s016",
+            "s010"
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_3",
+      "location": "At a lake",
+      "dialogue": [
+        {
+          "line_id": "line_8",
+          "speaker_id": "c1",
+          "text": "Oh! Three beautiful swans with long white necks! I wish I looked like you.",
+          "emotion": "surprised",
+          "action": "point",
+          "source_sentence_ids": [
+            "s017",
+            "s018",
+            "s019"
+          ]
+        },
+        {
+          "line_id": "line_9",
+          "speaker_id": "c3",
+          "text": "My friend, you do look like us. Look in the water!",
+          "emotion": "happy",
+          "action": "point",
+          "source_sentence_ids": [
+            "s020",
+            "s021"
+          ]
+        },
+        {
+          "line_id": "line_10",
+          "speaker_id": "c1",
+          "text": "I look down and see a beautiful white swan! I am not ugly after all!",
+          "emotion": "excited",
+          "action": "look_at",
+          "source_sentence_ids": [
+            "s022"
+          ]
+        }
+      ]
+    }
+  ]
+}

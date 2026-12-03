@@ -1,0 +1,160 @@
+{
+  "schema_version": "1.0",
+  "passage_id": "p013",
+  "generation_method": "direct",
+  "title": "A Foggy Climb on Mount Huangshan",
+  "language": "en",
+  "target_words": [
+    "wet",
+    "fog",
+    "tourist",
+    "tiring",
+    "ground"
+  ],
+  "characters": [
+    {
+      "id": "c1",
+      "name": "Peter"
+    },
+    {
+      "id": "c2",
+      "name": "Helen"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "scene_1",
+      "location": "On the mountain path, early morning",
+      "dialogue": [
+        {
+          "line_id": "line_1",
+          "speaker_id": "c1",
+          "text": "Helen, I'm not really enjoying this. Everything looks grey because of the heavy fog.",
+          "emotion": "sad",
+          "action": "look_at",
+          "source_sentence_ids": [
+            "s002",
+            "s003"
+          ]
+        },
+        {
+          "line_id": "line_2",
+          "speaker_id": "c2",
+          "text": "I know, but look at the ground. It's very wet, so we have to climb slowly.",
+          "emotion": "neutral",
+          "action": "point",
+          "source_sentence_ids": [
+            "s004"
+          ]
+        },
+        {
+          "line_id": "line_3",
+          "speaker_id": "c1",
+          "text": "Climbing is tiring! And my shoes are all wet and dirty too.",
+          "emotion": "sad",
+          "action": "none",
+          "source_sentence_ids": [
+            "s005",
+            "s006"
+          ]
+        },
+        {
+          "line_id": "line_4",
+          "speaker_id": "c2",
+          "text": "Don't worry. We're almost at the rest area. I can see other tourists there.",
+          "emotion": "happy",
+          "action": "point",
+          "source_sentence_ids": [
+            "s007"
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_2",
+      "location": "At the rest area",
+      "dialogue": [
+        {
+          "line_id": "line_5",
+          "speaker_id": "c1",
+          "text": "There are many tourists here, but they don't seem tired at all. They're talking and laughing!",
+          "emotion": "surprised",
+          "action": "look_at",
+          "source_sentence_ids": [
+            "s007",
+            "s008"
+          ]
+        },
+        {
+          "line_id": "line_6",
+          "speaker_id": "c2",
+          "text": "You're right! I'm in high spirits too. Let's keep going to Bright Peak.",
+          "emotion": "excited",
+          "action": "wave",
+          "source_sentence_ids": [
+            "s009",
+            "s010"
+          ]
+        },
+        {
+          "line_id": "line_7",
+          "speaker_id": "c1",
+          "text": "Okay, but my legs feel heavy. This fog makes everything look the same.",
+          "emotion": "neutral",
+          "action": "walk",
+          "source_sentence_ids": [
+            "s003"
+          ]
+        },
+        {
+          "line_id": "line_8",
+          "speaker_id": "c2",
+          "text": "Just a little more. The ground is still wet, so watch your step.",
+          "emotion": "neutral",
+          "action": "point",
+          "source_sentence_ids": [
+            "s004"
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_3",
+      "location": "At the top of Bright Peak",
+      "dialogue": [
+        {
+          "line_id": "line_9",
+          "speaker_id": "c1",
+          "text": "We're here at Bright Peak! I'm tired and hungry, but it feels good to be at the top!",
+          "emotion": "happy",
+          "action": "none",
+          "source_sentence_ids": [
+            "s010",
+            "s012"
+          ]
+        },
+        {
+          "line_id": "line_10",
+          "speaker_id": "c2",
+          "text": "Yes! Mount Huangshan is beautiful in the sunlight. The fog is gone now.",
+          "emotion": "excited",
+          "action": "point",
+          "source_sentence_ids": [
+            "s011"
+          ]
+        },
+        {
+          "line_id": "line_11",
+          "speaker_id": "c1",
+          "text": "You're right. The climb was tiring, but the view makes it all worth it.",
+          "emotion": "happy",
+          "action": "nod",
+          "source_sentence_ids": [
+            "s005",
+            "s012"
+          ]
+        }
+      ]
+    }
+  ]
+}

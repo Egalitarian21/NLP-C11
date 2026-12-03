@@ -1,0 +1,175 @@
+{
+  "schema_version": "1.0",
+  "passage_id": "p010",
+  "generation_method": "plan_then_generate",
+  "title": "Keeping Fit Together",
+  "language": "en",
+  "target_words": [
+    "fit",
+    "team",
+    "baseball",
+    "app",
+    "encourage"
+  ],
+  "characters": [
+    {
+      "id": "c1",
+      "name": "Leo"
+    },
+    {
+      "id": "c2",
+      "name": "Mia"
+    },
+    {
+      "id": "c3",
+      "name": "Sam"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "scene_1",
+      "location": "School playground",
+      "dialogue": [
+        {
+          "line_id": "line_1",
+          "speaker_id": "c1",
+          "text": "This year, my goal is to be really fit. I jog and swim, but I need something fun to keep me going.",
+          "emotion": "excited",
+          "action": "none",
+          "source_sentence_ids": [
+            "s007",
+            "s008"
+          ]
+        },
+        {
+          "line_id": "line_2",
+          "speaker_id": "c2",
+          "text": "Try this exercise app! It gives me exercises to do every day and shows my progress.",
+          "emotion": "happy",
+          "action": "point",
+          "source_sentence_ids": [
+            "s009",
+            "s010",
+            "s011"
+          ]
+        },
+        {
+          "line_id": "line_3",
+          "speaker_id": "c1",
+          "text": "That sounds great. Do your friends use it too?",
+          "emotion": "curious",
+          "action": "look_at",
+          "source_sentence_ids": [
+            "s012"
+          ]
+        },
+        {
+          "line_id": "line_4",
+          "speaker_id": "c2",
+          "text": "Yes! We have fun when we keep fit together. You can join us!",
+          "emotion": "happy",
+          "action": "wave",
+          "source_sentence_ids": [
+            "s013"
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_2",
+      "location": "Baseball field",
+      "dialogue": [
+        {
+          "line_id": "line_5",
+          "speaker_id": "c3",
+          "text": "Welcome to the baseball club! We practise three times a week after school.",
+          "emotion": "happy",
+          "action": "wave",
+          "source_sentence_ids": [
+            "s014",
+            "s018"
+          ]
+        },
+        {
+          "line_id": "line_6",
+          "speaker_id": "c1",
+          "text": "I love baseball! But hitting the ball is hard. I keep missing.",
+          "emotion": "sad",
+          "action": "none",
+          "source_sentence_ids": [
+            "s015"
+          ]
+        },
+        {
+          "line_id": "line_7",
+          "speaker_id": "c3",
+          "text": "Don't give up! I'll encourage you. Try again—you can do it!",
+          "emotion": "excited",
+          "action": "nod",
+          "source_sentence_ids": [
+            "s004",
+            "s005"
+          ]
+        },
+        {
+          "line_id": "line_8",
+          "speaker_id": "c1",
+          "text": "Thanks! I'll try again. (swings) I hit it! That feels great!",
+          "emotion": "excited",
+          "action": "none",
+          "source_sentence_ids": [
+            "s005"
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_3",
+      "location": "After practice",
+      "dialogue": [
+        {
+          "line_id": "line_9",
+          "speaker_id": "c2",
+          "text": "Leo, check your app! You exercised every day this week. Your progress is great!",
+          "emotion": "happy",
+          "action": "point",
+          "source_sentence_ids": [
+            "s011"
+          ]
+        },
+        {
+          "line_id": "line_10",
+          "speaker_id": "c1",
+          "text": "You're right! The app and baseball practice are really helping me get fit.",
+          "emotion": "happy",
+          "action": "nod",
+          "source_sentence_ids": [
+            "s006",
+            "s019"
+          ]
+        },
+        {
+          "line_id": "line_11",
+          "speaker_id": "c3",
+          "text": "And we encourage each other. We work as a team, and we win or lose as a team.",
+          "emotion": "happy",
+          "action": "nod",
+          "source_sentence_ids": [
+            "s020",
+            "s022"
+          ]
+        },
+        {
+          "line_id": "line_12",
+          "speaker_id": "c1",
+          "text": "I'm so glad I joined. Keeping fit with friends is the best!",
+          "emotion": "excited",
+          "action": "none",
+          "source_sentence_ids": [
+            "s013"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "schema_version": "1.0",
+  "passage_id": "p011",
+  "generation_method": "plan_then_generate",
+  "title": "A Better Breakfast and a Smarter Snack",
+  "language": "en",
+  "target_words": [
+    "meal",
+    "sugar",
+    "cause",
+    "habit",
+    "instead"
+  ],
+  "characters": [
+    {
+      "id": "c1",
+      "name": "Lily"
+    },
+    {
+      "id": "c2",
+      "name": "Ben"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "scene_1",
+      "location": "School hallway in the morning",
+      "dialogue": [
+        {
+          "line_id": "line_1",
+          "speaker_id": "c1",
+          "text": "Ben, you look sleepy again. Did you skip breakfast?",
+          "emotion": "curious",
+          "action": "look_at",
+          "source_sentence_ids": [
+            "s010",
+            "s013"
+          ]
+        },
+        {
+          "line_id": "line_2",
+          "speaker_id": "c2",
+          "text": "Yes, I was too busy. But I feel sleepy and can't focus in class.",
+          "emotion": "sad",
+          "action": "nod",
+          "source_sentence_ids": [
+            "s011",
+            "s013"
+          ]
+        },
+        {
+          "line_id": "line_3",
+          "speaker_id": "c1",
+          "text": "Food gives us energy. Eating three meals a day is important.",
+          "emotion": "neutral",
+          "action": "none",
+          "source_sentence_ids": [
+            "s009",
+            "s012"
+          ]
+        },
+        {
+          "line_id": "line_4",
+          "speaker_id": "c2",
+          "text": "You're right. I'll start with a proper morning meal.",
+          "emotion": "happy",
+          "action": "nod",
+          "source_sentence_ids": [
+            "s008",
+            "s009"
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_2",
+      "location": "School cafeteria at lunch",
+      "dialogue": [
+        {
+          "line_id": "line_5",
+          "speaker_id": "c1",
+          "text": "I have an apple for a snack. Sweet things like chocolate have lots of sugar.",
+          "emotion": "neutral",
+          "action": "point",
+          "source_sentence_ids": [
+            "s015",
+            "s017"
+          ]
+        },
+        {
+          "line_id": "line_6",
+          "speaker_id": "c2",
+          "text": "Too much sugar can cause tooth problems, right?",
+          "emotion": "curious",
+          "action": "look_at",
+          "source_sentence_ids": [
+            "s016"
+          ]
+        },
+        {
+          "line_id": "line_7",
+          "speaker_id": "c1",
+          "text": "Yes. When you want a snack, have fruit instead. An apple a day keeps the doctor away!",
+          "emotion": "happy",
+          "action": "wave",
+          "source_sentence_ids": [
+            "s017",
+            "s018"
+          ]
+        },
+        {
+          "line_id": "line_8",
+          "speaker_id": "c2",
+          "text": "Good idea. I'll choose fruit instead of sweets.",
+          "emotion": "excited",
+          "action": "nod",
+          "source_sentence_ids": [
+            "s017"
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_3",
+      "location": "Lily's kitchen after school",
+      "dialogue": [
+        {
+          "line_id": "line_9",
+          "speaker_id": "c1",
+          "text": "Let's cook our own meal instead of buying fast food. Fast food often has lots of salt, fat, and sugar.",
+          "emotion": "neutral",
+          "action": "point",
+          "source_sentence_ids": [
+            "s005",
+            "s008"
+          ]
+        },
+        {
+          "line_id": "line_10",
+          "speaker_id": "c2",
+          "text": "But fast food is easy and delicious. Eating it too often may cause heart problems later.",
+          "emotion": "sad",
+          "action": "none",
+          "source_sentence_ids": [
+            "s004",
+            "s007"
+          ]
+        },
+        {
+          "line_id": "line_11",
+          "speaker_id": "c1",
+          "text": "Cooking at home lets us make healthy balanced meals. It's a good habit.",
+          "emotion": "happy",
+          "action": "nod",
+          "source_sentence_ids": [
+            "s008",
+            "s020"
+          ]
+        },
+        {
+          "line_id": "line_12",
+          "speaker_id": "c2",
+          "text": "You're right. Healthy eating means healthy food and good eating habits.",
+          "emotion": "happy",
+          "action": "nod",
+          "source_sentence_ids": [
+            "s020"
+          ]
+        }
+      ]
+    }
+  ]
+}

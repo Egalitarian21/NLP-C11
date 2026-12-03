@@ -1,0 +1,158 @@
+{
+  "schema_version": "1.0",
+  "passage_id": "p007",
+  "generation_method": "direct",
+  "title": "Birthday Ideas",
+  "language": "en",
+  "target_words": [
+    "celebrate",
+    "mark",
+    "blow",
+    "height",
+    "grow"
+  ],
+  "characters": [
+    {
+      "id": "c1",
+      "name": "Lily"
+    },
+    {
+      "id": "c2",
+      "name": "Tom"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "scene_1",
+      "location": "Under a big tree in the village",
+      "dialogue": [
+        {
+          "line_id": "line_1",
+          "speaker_id": "c1",
+          "text": "My birthday is on 13th June. Every year, my family and I take a photo under this big tree.",
+          "emotion": "happy",
+          "action": "point",
+          "source_sentence_ids": [
+            "s001",
+            "s004"
+          ]
+        },
+        {
+          "line_id": "line_2",
+          "speaker_id": "c2",
+          "text": "That's nice! My birthday is on 28th July. I usually have a party with my friends to celebrate.",
+          "emotion": "happy",
+          "action": "nod",
+          "source_sentence_ids": [
+            "s011",
+            "s012"
+          ]
+        },
+        {
+          "line_id": "line_3",
+          "speaker_id": "c1",
+          "text": "How do you celebrate it?",
+          "emotion": "curious",
+          "action": "look_at",
+          "source_sentence_ids": [
+            "s009"
+          ]
+        },
+        {
+          "line_id": "line_4",
+          "speaker_id": "c2",
+          "text": "My mother makes a chocolate cake. Everyone sings, and then I make a wish and blow out the candles.",
+          "emotion": "excited",
+          "action": "none",
+          "source_sentence_ids": [
+            "s013",
+            "s014"
+          ]
+        },
+        {
+          "line_id": "line_5",
+          "speaker_id": "c1",
+          "text": "That sounds fun! This year, I want to plant a small tree for my 14th birthday.",
+          "emotion": "excited",
+          "action": "wave",
+          "source_sentence_ids": [
+            "s006"
+          ]
+        },
+        {
+          "line_id": "line_6",
+          "speaker_id": "c2",
+          "text": "A tree? Why?",
+          "emotion": "curious",
+          "action": "look_at",
+          "source_sentence_ids": []
+        },
+        {
+          "line_id": "line_7",
+          "speaker_id": "c1",
+          "text": "I'd like to watch it grow with me.",
+          "emotion": "happy",
+          "action": "none",
+          "source_sentence_ids": [
+            "s007"
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_2",
+      "location": "Tom's house, next to a door",
+      "dialogue": [
+        {
+          "line_id": "line_8",
+          "speaker_id": "c2",
+          "text": "Look, my father marks my height on the door every year.",
+          "emotion": "happy",
+          "action": "point",
+          "source_sentence_ids": [
+            "s016"
+          ]
+        },
+        {
+          "line_id": "line_9",
+          "speaker_id": "c1",
+          "text": "Wow, so many marks! It's fun to look at them later.",
+          "emotion": "surprised",
+          "action": "look_at",
+          "source_sentence_ids": [
+            "s017"
+          ]
+        },
+        {
+          "line_id": "line_10",
+          "speaker_id": "c2",
+          "text": "Yes! Next time, I also want to do something different. Any good ideas?",
+          "emotion": "curious",
+          "action": "nod",
+          "source_sentence_ids": [
+            "s018",
+            "s019"
+          ]
+        },
+        {
+          "line_id": "line_11",
+          "speaker_id": "c1",
+          "text": "It's a great idea to plant a tree for your birthday! Then you can watch it grow too.",
+          "emotion": "excited",
+          "action": "wave",
+          "source_sentence_ids": [
+            "s010"
+          ]
+        },
+        {
+          "line_id": "line_12",
+          "speaker_id": "c2",
+          "text": "That's a great idea! I can mark my height on the tree and watch it grow with me.",
+          "emotion": "happy",
+          "action": "nod",
+          "source_sentence_ids": []
+        }
+      ]
+    }
+  ]
+}

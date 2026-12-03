@@ -1,0 +1,183 @@
+{
+  "schema_version": "1.0",
+  "passage_id": "p008",
+  "generation_method": "direct",
+  "title": "Saving Elephants Together",
+  "language": "en",
+  "target_words": [
+    "save",
+    "forest",
+    "kill",
+    "danger",
+    "playful"
+  ],
+  "characters": [
+    {
+      "id": "c1",
+      "name": "Malee"
+    },
+    {
+      "id": "c2",
+      "name": "Ben"
+    },
+    {
+      "id": "c3",
+      "name": "Anan"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "scene_1",
+      "location": "Classroom in Thailand",
+      "dialogue": [
+        {
+          "line_id": "line_1",
+          "speaker_id": "c1",
+          "text": "Hi, I'm Malee. The elephant is my favourite animal. They are strong and clever.",
+          "emotion": "happy",
+          "action": "wave",
+          "source_sentence_ids": [
+            "s001",
+            "s002",
+            "s003"
+          ]
+        },
+        {
+          "line_id": "line_2",
+          "speaker_id": "c2",
+          "text": "I like them too. They are huge and have long trunks. They can pick up heavy things.",
+          "emotion": "excited",
+          "action": "nod",
+          "source_sentence_ids": [
+            "s008",
+            "s009",
+            "s010"
+          ]
+        },
+        {
+          "line_id": "line_3",
+          "speaker_id": "c3",
+          "text": "And they are very playful. They love to play in the water.",
+          "emotion": "happy",
+          "action": "none",
+          "source_sentence_ids": [
+            "s012"
+          ]
+        },
+        {
+          "line_id": "line_4",
+          "speaker_id": "c1",
+          "text": "Yes! But elephants are in danger. People cut down too many trees in the forest.",
+          "emotion": "sad",
+          "action": "look_at",
+          "source_sentence_ids": [
+            "s020",
+            "s021"
+          ]
+        },
+        {
+          "line_id": "line_5",
+          "speaker_id": "c2",
+          "text": "That's terrible. Some people also kill elephants for their ivory.",
+          "emotion": "sad",
+          "action": "none",
+          "source_sentence_ids": [
+            "s022"
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_2",
+      "location": "School garden",
+      "dialogue": [
+        {
+          "line_id": "line_6",
+          "speaker_id": "c3",
+          "text": "We must save the forests. Elephants need trees to live.",
+          "emotion": "neutral",
+          "action": "point",
+          "source_sentence_ids": [
+            "s023",
+            "s021"
+          ]
+        },
+        {
+          "line_id": "line_7",
+          "speaker_id": "c1",
+          "text": "And we can tell people not to buy things made of ivory.",
+          "emotion": "neutral",
+          "action": "nod",
+          "source_sentence_ids": [
+            "s023"
+          ]
+        },
+        {
+          "line_id": "line_8",
+          "speaker_id": "c2",
+          "text": "Let's make a poster for Thai Elephant Day on 13 March.",
+          "emotion": "excited",
+          "action": "none",
+          "source_sentence_ids": [
+            "s006"
+          ]
+        },
+        {
+          "line_id": "line_9",
+          "speaker_id": "c3",
+          "text": "Good idea! We can draw a playful elephant in the water.",
+          "emotion": "happy",
+          "action": "none",
+          "source_sentence_ids": [
+            "s012"
+          ]
+        }
+      ]
+    },
+    {
+      "scene_id": "scene_3",
+      "location": "School hall on Thai Elephant Day",
+      "dialogue": [
+        {
+          "line_id": "line_10",
+          "speaker_id": "c1",
+          "text": "Look at our poster! Many students are reading it.",
+          "emotion": "happy",
+          "action": "point",
+          "source_sentence_ids": []
+        },
+        {
+          "line_id": "line_11",
+          "speaker_id": "c2",
+          "text": "A boy just told me he won't buy ivory things. Our poster works!",
+          "emotion": "excited",
+          "action": "wave",
+          "source_sentence_ids": []
+        },
+        {
+          "line_id": "line_12",
+          "speaker_id": "c3",
+          "text": "Elephants are kind and clever. They help each other. We must save them.",
+          "emotion": "neutral",
+          "action": "nod",
+          "source_sentence_ids": [
+            "s016",
+            "s017",
+            "s014"
+          ]
+        },
+        {
+          "line_id": "line_13",
+          "speaker_id": "c1",
+          "text": "Yes, every elephant counts. Let's keep our forests safe for them.",
+          "emotion": "happy",
+          "action": "none",
+          "source_sentence_ids": [
+            "s024",
+            "s023"
+          ]
+        }
+      ]
+    }
+  ]
+}

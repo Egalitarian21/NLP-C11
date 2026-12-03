@@ -1,0 +1,31 @@
+{
+  "manifest_version": "task-a-v2.2-test-script-inventory-1.0",
+  "split": "test",
+  "passage_count": 10,
+  "script_count": 20,
+  "methods": ["direct", "plan_then_generate"],
+  "source_text_included": false,
+  "raw_logs_included": false,
+  "entries": [
+    {"passage_id": "p002", "method": "direct", "file": "p002_direct_v2.2.json", "title": "Lily's Family Photo", "characters": 3, "scenes": 3, "dialogue_lines": 13},
+    {"passage_id": "p002", "method": "plan_then_generate", "file": "p002_plan_then_generate_v2.2.json", "title": "Lily’s Family Photo", "characters": 2, "scenes": 2, "dialogue_lines": 15},
+    {"passage_id": "p004", "method": "direct", "file": "p004_direct_v2.2.json", "title": "Our Favourite Subjects", "characters": 2, "scenes": 1, "dialogue_lines": 10},
+    {"passage_id": "p004", "method": "plan_then_generate", "file": "p004_plan_then_generate_v2.2.json", "title": "Our Favourite Subjects", "characters": 2, "scenes": 1, "dialogue_lines": 9},
+    {"passage_id": "p006", "method": "direct", "file": "p006_direct_v2.2.json", "title": "Timo's Busy Tuesday", "characters": 2, "scenes": 3, "dialogue_lines": 17},
+    {"passage_id": "p006", "method": "plan_then_generate", "file": "p006_plan_then_generate_v2.2.json", "title": "One of Timo's School Days", "characters": 2, "scenes": 3, "dialogue_lines": 16},
+    {"passage_id": "p007", "method": "direct", "file": "p007_direct_v2.2.json", "title": "Birthday Ideas", "characters": 2, "scenes": 2, "dialogue_lines": 12},
+    {"passage_id": "p007", "method": "plan_then_generate", "file": "p007_plan_then_generate_v2.2.json", "title": "A Tree for My Birthday", "characters": 2, "scenes": 3, "dialogue_lines": 13},
+    {"passage_id": "p008", "method": "direct", "file": "p008_direct_v2.2.json", "title": "Saving Elephants Together", "characters": 3, "scenes": 3, "dialogue_lines": 13},
+    {"passage_id": "p008", "method": "plan_then_generate", "file": "p008_plan_then_generate_v2.2.json", "title": "Every Elephant Counts", "characters": 2, "scenes": 3, "dialogue_lines": 11},
+    {"passage_id": "p010", "method": "direct", "file": "p010_direct_v2.2.json", "title": "Three Friends, Three Ways to Keep Fit", "characters": 3, "scenes": 3, "dialogue_lines": 13},
+    {"passage_id": "p010", "method": "plan_then_generate", "file": "p010_plan_then_generate_v2.2.json", "title": "Keeping Fit Together", "characters": 3, "scenes": 3, "dialogue_lines": 12},
+    {"passage_id": "p011", "method": "direct", "file": "p011_direct_v2.2.json", "title": "A Better Breakfast", "characters": 2, "scenes": 3, "dialogue_lines": 13},
+    {"passage_id": "p011", "method": "plan_then_generate", "file": "p011_plan_then_generate_v2.2.json", "title": "A Better Breakfast and a Smarter Snack", "characters": 2, "scenes": 3, "dialogue_lines": 12},
+    {"passage_id": "p013", "method": "direct", "file": "p013_direct_v2.2.json", "title": "A Foggy Climb on Mount Huangshan", "characters": 2, "scenes": 3, "dialogue_lines": 11},
+    {"passage_id": "p013", "method": "plan_then_generate", "file": "p013_plan_then_generate_v2.2.json", "title": "Peter’s Mount Huangshan Trip", "characters": 2, "scenes": 3, "dialogue_lines": 12},
+    {"passage_id": "p014", "method": "direct", "file": "p014_direct_v2.2.json", "title": "Sam’s School Trip to a Farm", "characters": 3, "scenes": 3, "dialogue_lines": 15},
+    {"passage_id": "p014", "method": "plan_then_generate", "file": "p014_plan_then_generate_v2.2.json", "title": "A Day at the Farm", "characters": 3, "scenes": 3, "dialogue_lines": 14},
+    {"passage_id": "p015", "method": "direct", "file": "p015_direct_v2.2.json", "title": "The Ugly Duckling Finds a Friend", "characters": 3, "scenes": 3, "dialogue_lines": 10},
+    {"passage_id": "p015", "method": "plan_then_generate", "file": "p015_plan_then_generate_v2.2.json", "title": "The Ugly Duckling Finds a Friend", "characters": 3, "scenes": 3, "dialogue_lines": 11}
+  ]
+}
